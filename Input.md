@@ -1,5 +1,3 @@
-## Input
-
 An input type node allows sending a message formatted with jinja variables
 and capturing the response to transit to another node according to the validation.
 
