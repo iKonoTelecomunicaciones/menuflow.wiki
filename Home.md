@@ -6,3 +6,4 @@
 - [CheckTime](https://github.com/chatbot-smooth/menuflow/wiki/CheckTime#checktime)
 - [Media](https://github.com/chatbot-smooth/menuflow/wiki/Media#media)
 - [Email](https://github.com/chatbot-smooth/menuflow/wiki/Email#email)
+- [Location](https://github.com/chatbot-smooth/menuflow/wiki/Location)
