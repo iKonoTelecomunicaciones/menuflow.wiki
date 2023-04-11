@@ -7,3 +7,8 @@
 - [Media](https://github.com/chatbot-smooth/menuflow/wiki/Media#media)
 - [Email](https://github.com/chatbot-smooth/menuflow/wiki/Email#email)
 - [Location](https://github.com/chatbot-smooth/menuflow/wiki/Location)
+
+## Jinja environment constants
+- customer_room_id
+- bot_mxid
+- customer_mxid
