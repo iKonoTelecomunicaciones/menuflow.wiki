@@ -9,11 +9,7 @@
 - [Location](https://github.com/chatbot-smooth/menuflow/wiki/Location)
 
 ## Jinja environment constants
-- customer_room_id
-- customer_mxid
-- bot_mxid
 
-They can be used as follows:
 ```
 {{ customer_room_id }} -> @room_id:example.com
 {{ customer_mxid }} -> @user_id:example.com
