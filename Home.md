@@ -10,5 +10,12 @@
 
 ## Jinja environment constants
 - customer_room_id
-- bot_mxid
 - customer_mxid
+- bot_mxid
+
+They can be used as follows:
+```
+{{ customer_room_id }} -> @room_id:example.com
+{{ customer_mxid }} -> @user_id:example.com
+{{ bot_mxid }} -> @menuflowbot:example.com
+```
