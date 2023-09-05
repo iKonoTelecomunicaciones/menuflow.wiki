@@ -1,15 +1,15 @@
 ## HTTPRequest
 
-HTTPRequest is a subclass of Switch which allows sending a message formatted with jinja
-variables and capturing the response to transit to another node according to the validation
+HTTPRequest node allows making HTTP requests to external services.
 
-content:
+Content:
 
-```
+```yaml
 - id: 'r1'
   type: 'http_request'
-  method: 'GET'
+  method: 'GET | POST | PATCH | DELETE | PUT'
   url: 'https://inshorts.deta.dev/news?category={{category}}'
+  middleware: 'external_auth'
 
   variables:
     news: data
