@@ -1,11 +1,11 @@
 ## Email
 
-A email node allows a email to be sent,
+An email node allows sending an email to various recipiets,
 these emails can be formatted using jinja variables.
 
-content:
+Content:
 
-```
+```yaml
 - id: m1
   type: email
   server_id: "sample-server-id"
