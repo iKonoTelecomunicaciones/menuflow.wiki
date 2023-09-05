@@ -5,7 +5,7 @@ and from the result to transit to another node.
 
 Content:
 
-```
+```yaml
 - id: switch-1
   type: switch
   validation: '{{ opt }}'
